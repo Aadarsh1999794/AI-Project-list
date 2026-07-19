@@ -1,4 +1,4 @@
-# 📄 Chat with PDF using Groq + RAG
+# 📄 Chat with PDF using RAG
 
 A Retrieval-Augmented Generation (RAG) application that lets you upload any PDF and chat with its contents using **Groq-powered Large Language Models**.
 
