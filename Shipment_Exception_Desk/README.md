@@ -33,7 +33,6 @@ handlers are yours to build.
 ## Files
 | File | What it is |
 |---|---|
-| `llm.py` | Shared LangChain chat model (Groq by default). Given -- plumbing. |
 | `chains.py` | Given -- three ready-made LangChain chains (classify / escalate / draft email), same `prompt \| model \| parser` pattern as Class 2. |
 | `tools.py` | **Your task.** Three compensation calculators. |
 | `pipeline.py` | **Your task, and the core exercise.** Wire the chains and the compensation functions together with plain Python control flow. |
